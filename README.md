@@ -1,5 +1,6 @@
 # Ex-3-RECOGNITION-OF-A-VALID-ARITHMETIC-EXPRESSION-THAT-USES-OPERATOR-AND-USING-YACC
 # Date:02-12-2026
+# REGISTER NUMBER: 212225230268
 # AIM
 To write a yacc program to recognize a valid arithmetic expression that uses operator +,- ,* and /.
 # ALGORITHM
@@ -13,7 +14,7 @@ To write a yacc program to recognize a valid arithmetic expression that uses ope
 8.	Enter an arithmetic expression as input and the tokens are identified as output.
 # PROGRAM
 
-# exp3cd.l file
+# exp3_268.l file
 ```
 %{
 #include "y.tab.h"
@@ -48,7 +49,7 @@ int yywrap()
 
 ```
 
-# exp3cd.y file
+# exp3_268.y file
 
 ```
 
@@ -108,7 +109,6 @@ void yyerror(const char *s)
 ```
 # OUTPUT
 
-<img width="927" height="608" alt="image" src="https://github.com/user-attachments/assets/d167f3da-defb-4074-a2af-0de47bb23120" />
 
 
 # RESULT
